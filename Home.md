@@ -1,4 +1,4 @@
-# LONGEVIS Skills Wiki
+# Longevity Skills · LONGEVIS Wiki
 
 **English · 简体中文** | [Repository / 代码仓库](https://github.com/lijian19893333-boop/longevis-creative-production-skills) | [Website / 官网](https://www.longevis.net/)
 
@@ -16,17 +16,25 @@ These ten AI agent skills grew out of that work. We use them ourselves, refine t
 
 | English entry | 中文 | Purpose |
 |---|---|---|
-| [Science videos](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-science-video/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-science-video/SKILL.zh-CN.md) | Sources, mechanism storyboards, narration, subtitles and media checks |
-| [Investor pitch decks](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-roadshow-bp/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-roadshow-bp/SKILL.zh-CN.md) | Narrative, evidence, editable slides and PPTX image auditing |
-| [Product 3D and brochure renders](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-product-3d-workflow/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-product-3d-workflow/SKILL.zh-CN.md) | A/B variants, source snapshots, batch rendering and image packaging |
-| [Website launch](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-website-launch/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-website-launch/SKILL.zh-CN.md) | Media, domains/HTTPS, releases and SEO/GEO readiness |
-| [Reference-based product modeling](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-reference-product-modeling/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-reference-product-modeling/SKILL.zh-CN.md) | Multi-view geometry, silhouette comparison, native models and a local viewer |
-| [Material and lighting calibration](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-product-appearance-calibration/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-product-appearance-calibration/SKILL.zh-CN.md) | Materials, lighting, GLB recipes and native/browser display checks |
-| [Baota deployment and rollback](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-baota-website-ops/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-baota-website-ops/SKILL.zh-CN.md) | Static/SSR routing, persistent data, release candidates and public verification |
-| [Exterior design views](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-design-patent-3d-workflow/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-design-patent-3d-workflow/SKILL.zh-CN.md) | Native models, six-view orientation, complete silhouettes and package consistency |
-| [Equipment control apps](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-chamber-app/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-chamber-app/SKILL.zh-CN.md) | Features, settings, state machines, ACK/physical feedback and acceptance specs |
-| [Technical disclosures and engineering figures](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-patent-drafting/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevis-patent-drafting/SKILL.zh-CN.md) | Facts, components, drafts, annotation and editable figure-source consistency |
+| [Science videos](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-science-video/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-science-video/SKILL.zh-CN.md) | Sources, mechanism storyboards, narration, subtitles and media checks |
+| [Investor pitch decks](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-roadshow-bp/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-roadshow-bp/SKILL.zh-CN.md) | Narrative, evidence, editable slides and PPTX image auditing |
+| [Product 3D and brochure renders](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-3d-workflow/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-3d-workflow/SKILL.zh-CN.md) | A/B variants, source snapshots, batch rendering and image packaging |
+| [Website launch](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-website-launch/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-website-launch/SKILL.zh-CN.md) | Media, domains/HTTPS, releases and SEO/GEO readiness |
+| [Reference-based product modeling](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-reference-product-modeling/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-reference-product-modeling/SKILL.zh-CN.md) | Multi-view geometry, silhouette comparison, native models and a local viewer |
+| [Material and lighting calibration](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-appearance-calibration/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-appearance-calibration/SKILL.zh-CN.md) | Materials, lighting, GLB recipes and native/browser display checks |
+| [Baota deployment and rollback](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-baota-website-ops/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-baota-website-ops/SKILL.zh-CN.md) | Static/SSR routing, persistent data, release candidates and public verification |
+| [Exterior design views](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-design-patent-3d-workflow/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-design-patent-3d-workflow/SKILL.zh-CN.md) | Native models, six-view orientation, complete silhouettes and package consistency |
+| [Equipment control apps](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-chamber-app/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-chamber-app/SKILL.zh-CN.md) | Features, settings, state machines, ACK/physical feedback and acceptance specs |
+| [Technical disclosures and engineering figures](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-patent-drafting/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-patent-drafting/SKILL.zh-CN.md) | Facts, components, drafts, annotation and editable figure-source consistency |
 
+
+## Participate / 参与改进
+
+[Report a bug, suggest an improvement or ask a question / 反馈问题、提出建议或使用咨询](https://github.com/lijian19893333-boop/longevis-creative-production-skills/issues/new/choose) · [Contribution guide / 贡献指南](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/CONTRIBUTING.md) · [中文贡献指南](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/CONTRIBUTING.zh-CN.md) · [Public roadmap / 公开改进看板](https://github.com/users/lijian19893333-boop/projects/1) · [Actions / 自动检查](https://github.com/lijian19893333-boop/longevis-creative-production-skills/actions)
+
+Since v0.4.0, installation names use `longevity-*` instead of `longevis-*`. Back up local edits, install the new folder and confirm recognition, then remove the old folder to avoid duplicate loading.
+
+从 v0.4.0 起，安装名由 `longevis-*` 统一改为 `longevity-*`。已有用户请备份本地改动，安装新文件夹并确认识别后，再移除旧文件夹，避免重复加载。
 
 ## Get started
 
@@ -41,13 +49,13 @@ For Codex, a common installation location is `~/.codex/skills/`:
 git clone https://github.com/lijian19893333-boop/longevis-creative-production-skills.git
 cd longevis-creative-production-skills
 mkdir -p ~/.codex/skills
-cp -R skills/longevis-reference-product-modeling ~/.codex/skills/
+cp -R skills/longevity-reference-product-modeling ~/.codex/skills/
 ```
 
 Example prompt:
 
 ```text
-Use $longevis-reference-product-modeling.
+Use $longevity-reference-product-modeling.
 Create an editable model from my references and confirmed dimensions.
 Check silhouettes and view relationships first; deliver native files,
 GLB, a viewer and a list of remaining differences.
@@ -84,7 +92,7 @@ LONGEVIS 朗静岛是一家面向 biohacking（生物黑客）与 longevity（�
 调用示例：
 
 ```text
-使用 $longevis-reference-product-modeling，
+使用 $longevity-reference-product-modeling，
 根据参考图与已确认尺寸建立可编辑模型。
 先核对轮廓和视图关系，交付原生文件、GLB、查看器与仍存在的差异。
 ```
