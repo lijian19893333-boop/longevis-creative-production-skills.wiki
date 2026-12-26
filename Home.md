@@ -8,7 +8,7 @@ Welcome to the LONGEVIS Creative Production Skills Wiki. This is a starting poin
 
 LONGEVIS (朗静岛) is a biohacking and longevity hardware solutions company. Our products include electric and nitrogen cryotherapy chambers, mild hyperbaric oxygen chambers, infrared wellness cabins and dry flotation beds. Our daily work spans physical product design, digital interfaces, educational content, websites and project delivery.
 
-These ten AI agent skills grew out of that work. We use them ourselves, refine them as projects reveal new problems, and turn the lessons into reusable workflows, references, templates and helper scripts. We share them in the hope that they will help other builders, designers and teams with similar tasks.
+These fifteen AI agent skills grew out of that work. We use them ourselves, refine them as projects reveal new problems, and turn the lessons into reusable workflows, references, templates and helper scripts. We share them in the hope that they will help other builders, designers and teams with similar tasks.
 
 **Real work → daily use and iteration → lessons learned → reusable workflows → open source.**
 
@@ -26,6 +26,11 @@ These ten AI agent skills grew out of that work. We use them ourselves, refine t
 | [Exterior design views](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-design-patent-3d-workflow/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-design-patent-3d-workflow/SKILL.zh-CN.md) | Native models, six-view orientation, complete silhouettes and package consistency |
 | [Equipment control apps](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-chamber-app/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-chamber-app/SKILL.zh-CN.md) | Features, settings, state machines, ACK/physical feedback and acceptance specs |
 | [Technical disclosures and engineering figures](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-patent-drafting/SKILL.md) | [中文](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-patent-drafting/SKILL.zh-CN.md) | Facts, components, drafts, annotation and editable figure-source consistency |
+| [Software copyright applications and drafting](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-software-copyright/SKILL.md) | [软著申请与撰写](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-software-copyright/SKILL.zh-CN.md) | Agency templates, intake, function narratives, source provenance and drafter handoffs |
+| [Product story shorts](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-story-shorts/SKILL.md) | [产品短剧](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-story-shorts/SKILL.zh-CN.md) | Write a character-driven scene and time a voiced animatic |
+| [Reference-based product video](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-reference-product-video/SKILL.md) | [参考片转产品片](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-reference-product-video/SKILL.zh-CN.md) | Plan camera moves, lighting and cuts around verified product geometry |
+| [Video scoring](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-video-score/SKILL.md) | [视频配乐](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-video-score/SKILL.zh-CN.md) | Map cues to action, protect dialogue and check the exported mix |
+| [Product specification checks](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-spec-sync/SKILL.md) | [产品规格核对](https://github.com/lijian19893333-boop/longevis-creative-production-skills/blob/main/skills/longevity-product-spec-sync/SKILL.zh-CN.md) | Compare variants, units and approval states across exports and check saved quotes |
 
 
 ## Participate / 参与改进
@@ -78,7 +83,7 @@ Share generic methods and examples you have permission to publish. Keep customer
 
 LONGEVIS 朗静岛是一家面向 biohacking（生物黑客）与 longevity（长寿健康）领域的硬件解决方案公司，提供恢复科技设备与空间整体配置方案。产品覆盖纯电冷冻舱、液氮冷冻舱、微高压氧舱、红外光能舱和干式漂浮床。我们的日常工作涉及实体产品设计、数字交互、科普内容、网站和项目交付。
 
-这十个 Skill 都是我们在日常工作中使用、调整和总结出来的。从真正要完成的任务出发，把反复遇到的问题、有效的步骤和验收经验整理成可复用的方法，根据需要配上参考文档、模板和辅助脚本。我们把这些经验开源，希望能帮助到其他开发者、设计师和有相似需求的团队。
+这十五个 Skill 都是我们在日常工作中使用、调整和总结出来的。从真正要完成的任务出发，把反复遇到的问题、有效的步骤和验收经验整理成可复用的方法，根据需要配上参考文档、模板和辅助脚本。我们把这些经验开源，希望能帮助到其他开发者、设计师和有相似需求的团队。
 
 **实际工作需求 → 日常使用与迭代 → 总结经验 → 提炼通用方法 → 开源分享。**
 
